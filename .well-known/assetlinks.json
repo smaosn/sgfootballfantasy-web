@@ -4,7 +4,7 @@
          "target": {
            "namespace": "android_app",
            "package_name": "com.sam.singaporefpl",
-           "sha256_cert_fingerprints": ["YOUR_SHA256_FINGERPRINT"]
+           "sha256_cert_fingerprints": ["CE:DE:B2:DD:8F:52:82:09:F8:FC:99:57:10:D1:ED:BC:AB:48:B7:96:C8:13:A8:9C:83:6B:BD:4F:16:D2:66:7B"]
          }
        }
      ]
