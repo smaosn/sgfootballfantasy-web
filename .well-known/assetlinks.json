@@ -4,7 +4,10 @@
          "target": {
            "namespace": "android_app",
            "package_name": "com.sam.singaporefpl",
-           "sha256_cert_fingerprints": ["CE:DE:B2:DD:8F:52:82:09:F8:FC:99:57:10:D1:ED:BC:AB:48:B7:96:C8:13:A8:9C:83:6B:BD:4F:16:D2:66:7B"]
+           "sha256_cert_fingerprints": [
+                  "CE:DE:B2:DD:8F:52:82:09:F8:FC:99:57:10:D1:ED:BC:AB:48:B7:96:C8:13:A8:9C:83:6B:BD:4F:16:D2:66:7B",
+                  "87:58:5C:E5:F8:21:96:E4:5B:2E:AB:D6:C6:E0:90:B4:A1:B7:69:39:99:5F:D5:5D:68:AC:02:42:F1:99:04:95"
+           ]
          }
        }
      ]
